@@ -3,183 +3,88 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>APEX</title>
+  <titleAPEX</title>>
 
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+ <!-- Glow amarillo que sigue al cursor -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
 
-  <header class="navbar-shell">
-    <div class="navbar-inner">
+  <!-- ========================= NAVBAR ========================= -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
 
-      <!-- LOGO -->
-      <a href="#" class="navbar-logo-link" aria-label="APEX - Inicio">
-        <svg class="navbar-logo-svg" viewBox="0 0 184 76" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
-          <!-- A -->
-          <g class="navbar-logo-letter navbar-logo-letter-a">
-            <rect x="14" y="8" width="6" height="6"/>
-            <rect x="8" y="14" width="6" height="6"/>
-            <rect x="20" y="14" width="6" height="6"/>
-            <rect x="2" y="20" width="6" height="34"/>
-            <rect x="8" y="20" width="6" height="6"/>
-            <rect x="14" y="20" width="6" height="6"/>
-            <rect x="20" y="20" width="6" height="6"/>
-            <rect x="26" y="20" width="6" height="34"/>
-            <rect x="8" y="26" width="18" height="6"/>
-            <rect x="8" y="32" width="6" height="22"/>
-            <rect x="20" y="32" width="6" height="22"/>
-          </g>
-
-          <!-- P -->
-          <g class="navbar-logo-letter navbar-logo-letter-p">
-            <rect x="44" y="14" width="30" height="6"/>
-            <rect x="44" y="14" width="6" height="40"/>
-            <rect x="68" y="20" width="6" height="14"/>
-            <rect x="50" y="20" width="18" height="6"/>
-            <rect x="50" y="26" width="18" height="6"/>
-            <rect x="44" y="32" width="24" height="6"/>
-          </g>
-
-          <!-- E -->
-          <g class="navbar-logo-letter navbar-logo-letter-e">
-            <rect x="86" y="14" width="30" height="6"/>
-            <rect x="86" y="14" width="6" height="40"/>
-            <rect x="86" y="32" width="24" height="6"/>
-            <rect x="86" y="48" width="30" height="6"/>
-          </g>
-
-          <!-- X -->
-          <g class="navbar-logo-letter navbar-logo-letter-x">
-            <rect x="128" y="14" width="6" height="6"/>
-            <rect x="158" y="14" width="6" height="6"/>
-            <rect x="134" y="20" width="6" height="6"/>
-            <rect x="152" y="20" width="6" height="6"/>
-            <rect x="140" y="26" width="12" height="6"/>
-            <rect x="140" y="32" width="12" height="6"/>
-            <rect x="134" y="38" width="6" height="6"/>
-            <rect x="152" y="38" width="6" height="6"/>
-            <rect x="128" y="44" width="6" height="10"/>
-            <rect x="158" y="44" width="6" height="10"/>
-          </g>
-        </svg>
+      <!-- Logo -->
+      <a href="#" class="navbar__logo" aria-label="APEX — inicio">
+        <img src="logo.png" alt="APEX" class="navbar__logo-img">
       </a>
 
-      <!-- NAV LINKS + CTA -->
-      <nav class="navbar-nav-group">
-        <ul class="navbar-menu-list">
-          <li class="navbar-menu-item"><a href="#cursos" class="navbar-menu-link">CURSOS</a></li>
-          <li class="navbar-menu-item"><a href="#telemetria" class="navbar-menu-link">TELEMETRÍA</a></li>
-          <li class="navbar-menu-item"><a href="#simuladores" class="navbar-menu-link">SIMULADORES</a></li>
-        </ul>
+      <!-- Menú central -->
+      <nav class="navbar__menu" id="navbarMenu">
+        <a href="#cursos" class="navbar__link">CURSOS</a>
+        <a href="#telemetria" class="navbar__link">TELEMETRÍA</a>
+        <a href="#simuladores" class="navbar__link">SIMULADORES</a>
 
-        <a href="#registro" class="navbar-cta-button">
-          <span class="navbar-cta-label">REGISTRATE</span>
+        <!-- CTA dentro del menú mobile -->
+        <a href="#registro" class="navbar__cta navbar__cta--mobile">
+          <span>REGISTRATE</span>
         </a>
       </nav>
 
-    </div>
-  </header>
-    <section class="hero-shell">
-
-    <!-- IMAGEN DE FONDO -->
-    <div class="hero-background-image"></div>
-
-    <!-- OVERLAY GLITCH: mosaico de bloques rectangulares -->
-    <div class="hero-glitch-overlay" aria-hidden="true">
-      <div class="hero-glitch-block hero-glitch-block-01"></div>
-      <div class="hero-glitch-block hero-glitch-block-02"></div>
-      <div class="hero-glitch-block hero-glitch-block-03"></div>
-      <div class="hero-glitch-block hero-glitch-block-04"></div>
-      <div class="hero-glitch-block hero-glitch-block-05"></div>
-      <div class="hero-glitch-block hero-glitch-block-06"></div>
-      <div class="hero-glitch-block hero-glitch-block-07"></div>
-      <div class="hero-glitch-block hero-glitch-block-08"></div>
-      <div class="hero-glitch-block hero-glitch-block-09"></div>
-      <div class="hero-glitch-block hero-glitch-block-10"></div>
-      <div class="hero-glitch-block hero-glitch-block-11"></div>
-      <div class="hero-glitch-block hero-glitch-block-12"></div>
-      <div class="hero-glitch-block hero-glitch-block-13"></div>
-      <div class="hero-glitch-block hero-glitch-block-14"></div>
-      <div class="hero-glitch-block hero-glitch-block-15"></div>
-      <div class="hero-glitch-block hero-glitch-block-16"></div>
-      <div class="hero-glitch-block hero-glitch-block-17"></div>
-      <div class="hero-glitch-block hero-glitch-block-18"></div>
-      <div class="hero-glitch-block hero-glitch-block-19"></div>
-      <div class="hero-glitch-block hero-glitch-block-20"></div>
-      <div class="hero-glitch-block hero-glitch-block-21"></div>
-      <div class="hero-glitch-block hero-glitch-block-22"></div>
-      <div class="hero-glitch-block hero-glitch-block-23"></div>
-      <div class="hero-glitch-block hero-glitch-block-24"></div>
-      <div class="hero-glitch-block hero-glitch-block-25"></div>
-      <div class="hero-glitch-block hero-glitch-block-26"></div>
-      <div class="hero-glitch-block hero-glitch-block-27"></div>
-      <div class="hero-glitch-block hero-glitch-block-28"></div>
-      <div class="hero-glitch-block hero-glitch-block-29"></div>
-      <div class="hero-glitch-block hero-glitch-block-30"></div>
-      <div class="hero-glitch-block hero-glitch-block-31"></div>
-      <div class="hero-glitch-block hero-glitch-block-32"></div>
-    </div>
-
-    <!-- PANEL SÓLIDO DETRÁS DEL TÍTULO -->
-    <div class="hero-title-panel"></div>
-
-    <!-- PANEL SÓLIDO DETRÁS DE "SIM RACING" -->
-    <div class="hero-tag-panel"></div>
-
-    <!-- CONTENIDO -->
-    <div class="hero-content-layer">
-
-      <h1 class="hero-main-title">
-        <span class="hero-title-line">ENTRENA COMO</span>
-        <span class="hero-title-line">UN PILOTO REAL</span>
-      </h1>
-
-      <p class="hero-description-text">
-        La simulación ya no es un juego. Formamos pilotos virtuales mediante telemetría, análisis y entrenamiento.
-      </p>
-
-      <a href="#programas" class="hero-cta-button">
-        <span class="hero-cta-label">VER PROGRAMAS</span>
+      <!-- CTA desktop -->
+      <a href="#registro" class="navbar__cta navbar__cta--desktop">
+        <span>REGISTRATE</span>
       </a>
 
-      <span class="hero-side-tag">SIM RACING</span>
+      <!-- Botón hamburguesa (mobile) -->
+      <button class="navbar__burger" id="navbarBurger" aria-label="Abrir menú" aria-expanded="false">
+        <span class="navbar__burger-line"></span>
+        <span class="navbar__burger-line"></span>
+        <span class="navbar__burger-line"></span>
+      </button>
 
     </div>
+  </header>
 
-    <!-- BLOQUE AMARILLO DECORATIVO (escalón) -->
-    <div class="hero-decor-step" aria-hidden="true">
-      <div class="hero-decor-step-tall"></div>
-      <div class="hero-decor-step-short"></div>
+  <!-- ========================= HERO ========================= -->
+  <section class="hero" id="hero">
+
+    <!-- Imagen de fondo en blanco y negro -->
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__bg-overlay" aria-hidden="true"></div>
+
+    <!-- Composición de pixeles amarillos (grilla generada por JS) -->
+    <div class="hero__pixels" id="heroPixels" aria-hidden="true"></div>
+
+    <!-- Contenido principal -->
+    <div class="hero__block">
+      <div class="hero__content">
+        <h1 class="hero__title">
+          <span class="hero__title-line">ENTRENA COMO</span>
+          <span class="hero__title-line">UN PILOTO REAL</span>
+        </h1>
+
+        <p class="hero__subtitle">
+          La simulación ya no es un juego. Formamos pilotos virtuales
+          mediante telemetría, análisis y entrenamiento.
+        </p>
+      </div>
+
+      <!-- CTA: hermano de .hero__content (no hijo), para que el clip-path
+           irregular de la caja amarilla no lo recorte -->
+      <a href="#programas" class="hero__cta">
+        <span>VER PROGRAMAS</span>
+      </a>
     </div>
 
   </section>
 
-<script>
-// SECCIÓN 02 — HERO
-// El diseño no muestra animaciones o interacciones dinámicas explícitas.
-// Se deja únicamente un scroll suave al hacer click en "VER PROGRAMAS",
-// ya que es el comportamiento esperado de un CTA ancla (#programas),
-// sin agregar elementos ni efectos que no estén en la imagen original.
+<script src="script.js"></script>
 
-document.addEventListener('DOMContentLoaded', () => {
-  const heroCta = document.querySelector('.hero-cta-button');
 
-  if (heroCta) {
-    heroCta.addEventListener('click', (e) => {
-      const targetId = heroCta.getAttribute('href');
-      const targetEl = document.querySelector(targetId);
-      if (targetEl) {
-        e.preventDefault();
-        targetEl.scrollIntoView({ behavior: 'smooth' });
-      }
-      // Si la sección de destino todavía no existe (próxima sección
-      // pendiente de construir), no se previene el comportamiento default.
-    });
-  }
-});
 
-</script>
  <section class="sobre-apex-shell">
 
     <!-- COLUMNA IZQUIERDA: TEXTO -->
